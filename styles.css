@@ -18,6 +18,13 @@
 
 * { box-sizing: border-box; }
 
+html.warm-light {
+  --paper: #f0ede2;
+  --paper-deep: #e7e2d4;
+  --line: #cec8b7;
+  --soft: #e2ddcf;
+}
+
 body {
   min-width: 320px;
   min-height: 100vh;

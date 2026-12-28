@@ -33,6 +33,10 @@ function iconMarkup(type) {
 
 function refresh() {
   screen.classList.remove("refreshing");
+  if (document.documentElement.dataset.fastRefresh === "false") {
+    screen.setAttribute("aria-busy", "false");
+    return;
+  }
   void screen.offsetWidth;
   screen.classList.add("refreshing");
   screen.setAttribute("aria-busy", "true");
@@ -122,7 +126,7 @@ function renderReader() {
     <button class="back-link" data-screen="home">← &nbsp;HOME</button>
     <p class="eyebrow">The Secret Garden · Chapter IV</p>
     <article class="reader-page">
-      <h2“Martha</h2>
+      <h2>“Martha</h2>
       <p>When Mary woke in the morning, it was because a young housemaid had come into her room to light the fire and was kneeling on the hearth-rug raking out the cinders noisily.</p>
       <p>“What’s your name?” Mary asked, and the girl looked up and answered, “Martha, miss.”</p>
       <p>“The room is very cold,” Mary said.</p>
