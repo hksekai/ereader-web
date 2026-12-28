@@ -7,12 +7,19 @@ const types = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
+  ".png": "image/png",
   ".svg": "image/svg+xml",
 };
 
 createServer(async (request, response) => {
   const pathname = new URL(request.url, "http://localhost").pathname;
-  const requestedPath = pathname === "/" ? "/index.html" : decodeURIComponent(pathname);
+  const normalizedPath = pathname === "/ereader" ? "/ereader/" : pathname;
+  const relativePath = normalizedPath === "/"
+    ? "/index.html"
+    : normalizedPath.startsWith("/ereader/")
+      ? decodeURIComponent(normalizedPath.slice("/ereader".length) || "/")
+      : decodeURIComponent(normalizedPath);
+  const requestedPath = relativePath === "/" ? "/index.html" : relativePath;
   const filePath = resolve(root, `.${requestedPath}`);
 
   if (filePath !== root && !filePath.startsWith(`${root}${sep}`)) {

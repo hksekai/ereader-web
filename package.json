@@ -4,7 +4,8 @@
   "description": "A monochrome e-ink Android home screen concept.",
   "main": "server.mjs",
   "scripts": {
-    "start": "node server.mjs"
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs"
   },
   "repository": {
     "type": "git",

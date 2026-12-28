@@ -12,6 +12,8 @@ npm start
 
 Open [http://localhost:4173](http://localhost:4173).
 
+The app is also available locally at [http://localhost:4173/ereader/](http://localhost:4173/ereader/) for subpath-compatible hosting.
+
 ## Screenshots
 
 ![Paper home screen](screenshots/paper-home.png)
