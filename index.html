@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9e9e2">
+    <base href="./">
+    <title>Paper — e-ink Android concept</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="device" aria-label="Paper e-reader device">
+      <div class="status-bar">
+        <span id="clock">9:41</span>
+        <span class="status-right" aria-label="Wi-Fi connected, battery 82 percent">
+          <span class="wifi-icon" aria-hidden="true">⌁</span>
+          <span class="battery"><span></span></span>
+          <span>82%</span>
+        </span>
+      </div>
+
+      <header class="topbar">
+        <button class="brand-button" data-screen="home" aria-label="Go to home screen">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>paper<span class="brand-dot">.</span></span>
+        </button>
+        <button class="round-button" id="sleep-button" aria-label="Refresh display" title="Refresh display">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/></svg>
+        </button>
+      </header>
+
+      <section id="screen" class="screen" aria-live="polite" aria-busy="false"></section>
+
+      <nav class="bottom-nav" aria-label="Main navigation">
+        <button class="nav-button active" data-screen="home" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+          <span>Home</span>
+        </button>
+        <button class="nav-button" data-screen="store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l1 12H3L4 8Zm4 0a4 4 0 0 1 8 0"/></svg>
+          <span>Library</span>
+        </button>
+        <button class="nav-button" data-screen="settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.4.8l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.4-.8l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.7l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.4-.8l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.4.8l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.6Z"/></svg>
+          <span>Settings</span>
+        </button>
+      </nav>
+      <div class="gesture-bar" aria-hidden="true"><span></span></div>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
